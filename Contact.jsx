@@ -1,3 +1,5 @@
+import './index.css' 
+
 export default function Contact(props) {
     return (
         <article className="contact-card">
